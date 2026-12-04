@@ -88,12 +88,12 @@ MusicTagStudio 是一个**给自己用**的 Windows 桌面音乐标签工具：�
 
 ## 下载安装
 
-到 **[Releases · v1.0](https://github.com/ZzicoChen/MusicTagStudio/releases/latest)** 下载，两种形式任选：
+到 **[Releases · v1.1](https://github.com/ZzicoChen/MusicTagStudio/releases/latest)** 下载，两种形式任选：
 
 | 版本 | 文件 | 安装 / 使用 |
 |---|---|---|
-| **Windows 安装版** | `MusicTagStudio-Win-64-Setup-v1.0.exe` | 双击 → 选择安装目录 → 安装。自动建桌面 / 开始菜单快捷方式，写 HKCU 卸载项，可在「应用和功能」里卸载 |
-| **Windows 便携版** | `MusicTagStudio-Win-64-Portable-v1.0.zip` | 解压到任意目录，双击 `MusicTagStudio.exe` 即用。整个文件夹要保留（`_internal` 不能单独删） |
+| **Windows 安装版** | `MusicTagStudio-Win-64-Setup-v1.1.exe` | 双击 → 选择安装目录 → 安装。自动建桌面 / 开始菜单快捷方式，写 HKCU 卸载项，可在「应用和功能」里卸载 |
+| **Windows 便携版** | `MusicTagStudio-Win-64-Portable-v1.1.zip` | 解压到任意目录，双击 `MusicTagStudio.exe` 即用。整个文件夹要保留（`_internal` 不能单独删） |
 
 两者程序内容完全一致，只是分发形式不同。全程不需要装 Python，依赖已打包。
 
