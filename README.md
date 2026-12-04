@@ -10,7 +10,7 @@
 
 **Windows 音乐标签批量编辑器 · 本地文件、纯离线、不传云端**
 
-![Version](https://img.shields.io/badge/version-v1.0%20%E6%AD%A3%E5%BC%8F%E7%89%88-3fb950?style=flat-square&labelColor=1f2328)
+![Version](https://img.shields.io/badge/version-v1.1%20%E6%AD%A3%E5%BC%8F%E7%89%88-3fb950?style=flat-square&labelColor=1f2328)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64-58a6ff?style=flat-square&labelColor=1f2328)
 ![Engine](https://img.shields.io/badge/PySide6-6.12-8957e5?style=flat-square&labelColor=1f2328)
 ![License](https://img.shields.io/badge/license-personal%20use-d29922?style=flat-square&labelColor=1f2328)
@@ -132,6 +132,12 @@ MusicTagStudio\                 ← 程序目录（安装版为安装时选的�
 
 ## 更新日志
 
+### v1.1 正式版（2026-12-05）
+
+- **封面搜索右键操作**：在「搜索封面」结果图上点右键，可直接「打开封面（系统看图）」查看原图，或「复制图片」到剪贴板
+- **全新 MiT 图标**：主窗口、任务栏、安装包与仓库首页统一更换为黑底白字 MiT 图标
+- 版本号升级至 v1.1
+
 ### v1.0 正式版（2026-11-26）
 
 **界面**
@@ -182,7 +188,7 @@ MusicTagStudio\                 ← 程序目录（安装版为安装时选的�
 <tr>
 <td width="50%" valign="top">
 
-**MusicTagStudio** `v1.0 正式版`
+**MusicTagStudio** `v1.1 正式版`
 
 - 运行环境：Windows x64 · Python 3.13 + PySide6 · mutagen · 目录版
 - 作者：**Zzico** · [GitHub](https://github.com/ZzicoChen)
