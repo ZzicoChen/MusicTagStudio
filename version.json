@@ -1,9 +1,9 @@
 {
-  "version": "1.1",
-  "notes": "MusicTagStudio v1.1 正式版：封面搜索支持右键打开原图 / 复制图片；全新 MiT 图标；批量标签编辑、封面搜索与替换、歌词搜索 / 编码修正、跨源匹配、撤销备份；帮助页一体式检测更新，三路镜像兜底读取本文件。",
+  "version": "1.2",
+  "notes": "MusicTagStudio v1.2 正式版：右键菜单「打开目录」升级为「定位文件」，直接在资源管理器中选中曲目；修复封面搜索在连点搜索、搜索中关窗等场景下的闪退问题（后台线程生命周期加固），歌词搜索同步加固；批量标签编辑、封面搜索与替换、歌词搜索 / 编码修正、跨源匹配、撤销备份；帮助页一体式检测更新，三路镜像兜底读取本文件。",
   "page": "https://github.com/ZzicoChen/MusicTagStudio/releases/latest",
   "assets": {
-    "installer": "MusicTagStudio-Win-64-Setup-v1.1.exe",
-    "portable": "MusicTagStudio-Win-64-Portable-v1.1.zip"
+    "installer": "MusicTagStudio-Win-64-Setup-v1.2.exe",
+    "portable": "MusicTagStudio-Win-64-Portable-v1.2.zip"
   }
 }
