@@ -10,7 +10,7 @@
 
 **Windows 音乐标签批量编辑器 · 本地文件、纯离线、不传云端**
 
-![Version](https://img.shields.io/badge/version-v1.1%20%E6%AD%A3%E5%BC%8F%E7%89%88-3fb950?style=flat-square&labelColor=1f2328)
+![Version](https://img.shields.io/badge/version-v1.2%20%E6%AD%A3%E5%BC%8F%E7%89%88-3fb950?style=flat-square&labelColor=1f2328)
 ![Platform](https://img.shields.io/badge/platform-Windows%20x64-58a6ff?style=flat-square&labelColor=1f2328)
 ![Engine](https://img.shields.io/badge/PySide6-6.12-8957e5?style=flat-square&labelColor=1f2328)
 ![License](https://img.shields.io/badge/license-personal%20use-d29922?style=flat-square&labelColor=1f2328)
@@ -88,12 +88,12 @@ MusicTagStudio 是一个**给自己用**的 Windows 桌面音乐标签工具：�
 
 ## 下载安装
 
-到 **[Releases · v1.1](https://github.com/ZzicoChen/MusicTagStudio/releases/latest)** 下载，两种形式任选：
+到 **[Releases · v1.2](https://github.com/ZzicoChen/MusicTagStudio/releases/latest)** 下载，两种形式任选：
 
 | 版本 | 文件 | 安装 / 使用 |
 |---|---|---|
-| **Windows 安装版** | `MusicTagStudio-Win-64-Setup-v1.1.exe` | 双击 → 选择安装目录 → 安装。自动建桌面 / 开始菜单快捷方式，写 HKCU 卸载项，可在「应用和功能」里卸载 |
-| **Windows 便携版** | `MusicTagStudio-Win-64-Portable-v1.1.zip` | 解压到任意目录，双击 `MusicTagStudio.exe` 即用。整个文件夹要保留（`_internal` 不能单独删） |
+| **Windows 安装版** | `MusicTagStudio-Win-64-Setup-v1.2.exe` | 双击 → 选择安装目录 → 安装。自动建桌面 / 开始菜单快捷方式，写 HKCU 卸载项，可在「应用和功能」里卸载 |
+| **Windows 便携版** | `MusicTagStudio-Win-64-Portable-v1.2.zip` | 解压到任意目录，双击 `MusicTagStudio.exe` 即用。整个文件夹要保留（`_internal` 不能单独删） |
 
 两者程序内容完全一致，只是分发形式不同。全程不需要装 Python，依赖已打包。
 
@@ -131,6 +131,13 @@ MusicTagStudio\                 ← 程序目录（安装版为安装时选的�
 ---
 
 ## 更新日志
+
+### v1.2 正式版（2026-12-06）
+
+- **「定位文件」**：主窗口右键菜单的「打开目录」改为「定位文件」，直接在资源管理器中打开所在目录并选中该曲目文件（快捷键 Ctrl+Shift+E 同步更名）
+- **修复封面搜索闪退**：搜索过程中连点「搜索」、搜索中关闭弹窗等场景下，后台搜索线程未正确收尾会导致 Qt 直接 abort（异常码 0xc0000409）；现已支持取消、等待与超时托管，关窗 / 确定 / 取消 / 退出主窗口统一回收线程
+- **歌词搜索同步加固**：歌词搜索弹窗采用同一套线程生命周期管理，避免同类闪退
+- 版本号升级至 v1.2
 
 ### v1.1 正式版（2026-12-05）
 
@@ -188,7 +195,7 @@ MusicTagStudio\                 ← 程序目录（安装版为安装时选的�
 <tr>
 <td width="50%" valign="top">
 
-**MusicTagStudio** `v1.1 正式版`
+**MusicTagStudio** `v1.2 正式版`
 
 - 运行环境：Windows x64 · Python 3.13 + PySide6 · mutagen · 目录版
 - 作者：**Zzico** · [GitHub](https://github.com/ZzicoChen)
